@@ -1,0 +1,15 @@
+@import url('https://fonts.googleapis.com/css2?family=Audiowide&display=swap');
+
+body{
+    font-size: 1rem;
+    text-align: center;
+    background-image: linear-gradient(direction, rgb(74, 158, 57), rgb(13, 24, 13), rgb(60, 134, 58), rgb(0, 0, 0));
+}
+header{
+    font-size: 1rem;
+    font-family: Audiowide;
+}
+h1 {
+    font-size: 1rem;
+    text-align: center;
+}
